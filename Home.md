@@ -29,20 +29,44 @@
 ## 📂 Plugin Files & Structure
 ```
 /ai-Story Maker
- ├── LICENSE                        # GPLv2 or later license
- ├── README.md                      # Plugin documentation
- ├── assets
- │   └── story-style.css             # Styles for AI-generated stories
- ├── includes
- │   ├── admin-page.php              # Admin dashboard functionality
- │   ├── generate-story.php          # AI story generation logic
- │   ├── get-photos-pexels.php       # Fetch photos from Pexels (TODO: Not yet implemented)
- │   ├── get-photos-unsplash.php     # Fetch photos from Unsplash API
- │   ├── log-management.php          # Logging system for generated content
- │   └── story-scroller.php           # Story scroller feature [short-code] for AI stories
- ├── templates
- │   └── single-ai-story.php         # Template for displaying AI-generated stories
- └── ai-story-maker.php           # Main plugin file
+├── LICENSE
+├── README.txt
+├── admin
+│   ├── class-ai-story-maker-admin.php
+│   ├── class-ai-story-maker-api-keys.php
+│   ├── class-ai-story-maker-prompt-editor.php
+│   ├── class-ai-story-maker-settings-page.php
+│   ├── css
+│   │   ├── admin.css
+│   │   └── index.php
+│   ├── index.php
+│   ├── js
+│   │   ├── admin.js
+│   │   └── index.php
+│   └── templates
+│       ├── index.php
+│       ├── prompt-editor-template.php
+│       └── welcome-tab-template.php
+├── ai-story-maker.php
+├── includes
+│   ├── class-ai-story-maker-log-management.php
+│   ├── class-ai-story-maker-story-generator.php
+│   ├── index.php
+│   ├── repository-open-graph.svg
+│   └── story-scroller.php
+├── languages
+│   ├── ai-story-maker-es_ES.mo
+│   ├── ai-story-maker-es_ES.po
+│   ├── ai-story-maker-fr_CA.mo
+│   ├── ai-story-maker-fr_CA.po
+│   └── ai-story-maker.pot
+├── public
+│   ├── css
+│   │   ├── index.php
+│   │   └── story-style.css
+│   ├── index.php
+│   └── single-ai-story.php
+└── uninstall.php
 ```
 
 ## 📜 Guide to Writing a Sample Prompt

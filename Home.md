@@ -114,6 +114,31 @@ Use the `{img_unsplash:keyword1,keyword2}` placeholder inside your prompt text:
 - Others are inserted within the article.
 
 ---
+# Displaying Generated Stories
+
+AI Story Maker saves AI-generated content as standard WordPress posts.  
+This means your stories automatically appear wherever your site shows posts, such as:
+
+- Blog pages
+- Post archives
+- Menus and featured areas
+
+Additionally, the plugin provides a shortcode to display a scrolling bar of stories at the bottom of any page or post.
+
+## 📜 Shortcode: `[aistma_scroller]`
+
+The shortcode `[aistma_scroller]` displays a dynamic, horizontal scrolling bar showing the latest AI-generated stories.
+
+You can use the shortcode in:
+
+- WordPress pages or posts
+- A Shortcode block
+- Widget areas that support shortcodes
+- PHP templates:
+
+```php
+echo do_shortcode('[aistma_scroller]');
+
 
 ## 📂 Plugin File Structure
 

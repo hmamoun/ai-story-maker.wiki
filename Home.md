@@ -1,179 +1,237 @@
-AI Story Maker
-📌 Overview
-AI Story Maker is a WordPress plugin that automatically generates AI-powered stories and inserts relevant images into posts. It integrates with OpenAI for text generation and Unsplash for high-quality, royalty-free images, making content creation effortless.
+# AI Story Maker
 
-🔹 Features
-AI-Generated Stories – Instantly create original WordPress posts using OpenAI's powerful models.
+## 📌 Overview
 
-Smart Image Integration – Fetch dynamic images from Unsplash based on your prompts.
+**AI Story Maker** is a WordPress plugin that automatically generates AI-powered stories and fetches relevant images. It integrates with OpenAI for text generation and Unsplash for high-quality royalty-free images, making content creation effortless.
 
-Admin Dashboard – Manage prompts, settings, and story generation easily.
+---
 
-Custom Story Scroller – Showcase generated stories dynamically on your website.
+## 🔹 Features
 
-Logging System – Track generated posts and capture errors for easy debugging.
+- **AI-Generated Stories** – Instantly create original WordPress posts using OpenAI models.
+- **Smart Image Integration** – Fetch royalty-free images from Unsplash automatically.
+- **Admin Dashboard** – Manage prompts, settings, and story generation.
+- **Custom Story Scroller** – Showcase generated stories dynamically on your site.
+- **Logging System** – Track AI activity and debug errors.
+- **Auto Model Attribution** – Automatically credit the AI model used at the end of articles.
 
-Auto Model Attribution – Automatically insert the AI model used at the end of each story for transparency.
+---
 
-🔧 Installation
-You have two ways to install AI Story Maker:
+## 🔧 Installation
 
-Option 1: Install from WordPress Plugin Directory (Recommended)
-Go to Plugins > Add New in your WordPress dashboard.
+### Option 1: Install from WordPress Plugin Directory (Recommended)
 
-Search for "AI Story Maker".
+- Go to **Plugins > Add New** in your WordPress dashboard.
+- Search for "**AI Story Maker**".
+- Click **Install Now** and then **Activate**.
 
-Click Install Now and then Activate.
+*(Note: If pending approval, use Option 2.)*
 
-(If the plugin is still pending approval, use Option 2.)
+### Option 2: Install via ZIP Upload
 
-Option 2: Install by Uploading ZIP
-Download the ZIP file from the [GitHub Repository](https://github.com/hmamoun/ai-story-maker).
+- Download the ZIP from the [GitHub Repository](https://github.com/hmamoun/ai-story-maker).
+- Go to **Plugins > Add New > Upload Plugin**.
+- Upload the ZIP file, install, and activate.
 
-In your WordPress dashboard, go to Plugins > Add New > Upload Plugin.
+---
 
-Upload the ZIP file, then click Install Now and Activate.
+## 📋 Setup After Installation
 
-📋 Setup After Installation
-1. Create API Accounts
-OpenAI Account:
-[Sign up for OpenAI](https://platform.openai.com/signup) and create an API key.
-Note: OpenAI provides free trial credits, but continued usage may require payment.
+### 1. Create API Accounts
 
-Unsplash Developer Account:
-[Sign up for Unsplash](https://unsplash.com/join) and create an app to get your API Access Key.
-Note: Unsplash API access is free for most standard usage, but commercial/high volume usage may require special approval.
+- **OpenAI Account**  
+  [Sign up for OpenAI](https://platform.openai.com/signup) and create an API key.  
+  _Note: OpenAI offers free trial credits, but continued usage may require payment._
 
-2. Configure Plugin Settings
-Go to AI Story Maker > Settings in your WordPress dashboard.
+- **Unsplash Developer Account**  
+  [Sign up for Unsplash](https://unsplash.com/join) and create an application to get your API key.  
+  _Note: Unsplash's API is free for most common uses, but higher usage or commercial use may require additional approval._
 
-Enter your OpenAI API Key and Unsplash API Key.
+### 2. Configure API Keys
 
-Configure log retention, story generation schedule, and author settings.
+- Go to **AI Story Maker > Settings**.
+- Enter your **OpenAI API Key** and **Unsplash API Key**.
+- Save your settings.
 
-Save your changes.
+---
 
-⚙️ Story Generation Settings
-Log Retention (Days)
-Define how long logs are kept.
+## ⚙️ Story Generation Settings
 
-Set 0 to keep logs forever, or any other number to automatically delete older logs.
+### Log Retention (Days)
 
-Generate New Stories Every (Days)
-Set how often new AI stories should be generated automatically.
+- Set how long logs are kept.
+- Set `0` to keep logs indefinitely.
 
-Set to 0 to disable scheduled story creation.
+### Generate New Stories Every (Days)
 
-Select Story Author
-Choose which WordPress user will be assigned as the author of generated posts.
+- Control how often new AI stories are generated automatically.
+- Set to `0` to disable scheduled story creation.
 
-Only users with "Author" or higher roles are recommended.
+### Select Story Author
 
-✏️ Managing Prompts
-The Prompt Editor lets you create, edit, and manage the instructions for AI-generated posts.
+- Choose the WordPress user that will be assigned as the author of generated posts.
 
-Adding a New Prompt
-Go to AI Story Maker > Prompt Editor.
+---
 
-Click Add New Prompt.
+## ✏️ Managing Prompts
 
-A new empty row will appear for you to fill out:
+### Adding a New Prompt
 
-Prompt Text: The instruction given to AI.
+- Go to **AI Story Maker > Prompt Editor**.
+- Click **Add New Prompt**.
+- A new empty row will appear.
+- Fill in:
+  - **Prompt Text** (the instruction for AI)
+  - **Category** (WordPress category for the post)
+  - Additional options (auto-publish, author, image placeholders)
 
-Category: The WordPress category where the story will be published.
+**Important:**  
+After adding or editing prompts, you must click **Save Changes** to apply your updates.
 
-Other Settings: Options like auto-publish, author override, etc.
+### Deleting a Prompt
 
-Important: After adding or editing prompts, you must click Save Changes to confirm your updates.
+- Click **Delete** next to any prompt.
+- The row will be marked for deletion.
+- Click **Save Changes** to finalize.
 
-Deleting a Prompt
-Click the Delete button next to the prompt.
+---
 
-The row will be highlighted for deletion.
+### General Instructions vs Prompt Text
 
-Click Save Changes to finalize deletion.
+- **General Instructions** apply globally to all prompts (tone, length, references, etc.).
+- **Prompt Texts** are individual instructions for each post.
 
-General Instructions vs Prompt Text
-General Instructions:
-Common rules applied to all prompts (e.g., story length, tone, reference requirements).
+Both are merged automatically when generating a story.
 
-Prompt Text:
-Specific individual instructions for each post generated.
+---
 
-Both are merged automatically when generating AI content.
+### Fetching Related Photos
 
-Fetching Related Photos
-Inside your prompt text, you can insert {img_unsplash:keyword1,keyword2}.
+Use the `{img_unsplash:keyword1,keyword2}` placeholder inside your prompt text:
 
-The plugin will search Unsplash for images matching those keywords.
+- The plugin will search Unsplash for relevant images.
+- The first image becomes the featured image.
+- Others are inserted within the article.
 
-The first image becomes the featured image, others are embedded within the content.
+---
 
-🧠 Writing Better Prompts
-Sample prompt idea:
+## 📂 Plugin File Structure
 
-"Write a detailed blog post about emerging trends in clean energy. Include at least two examples and three external references."
-
-Use {img_unsplash:clean energy,renewable} to fetch related images automatically.
-
-📂 Plugin File Structure
-pgsql
-Copy
-Edit
+```plaintext
+ai-story-maker
 ├── ai-story-maker.php
+├── LICENSE
+├── README.txt
 ├── uninstall.php
-├── admin/
+├── admin
 │   ├── class-ai-story-maker-admin.php
 │   ├── class-ai-story-maker-api-keys.php
 │   ├── class-ai-story-maker-prompt-editor.php
 │   ├── class-ai-story-maker-settings-page.php
-├── includes/
+│   ├── index.php
+│   ├── css
+│   │   ├── admin.css
+│   │   └── index.php
+│   ├── js
+│   │   ├── admin.js
+│   │   └── index.php
+│   └── templates
+│       ├── index.php
+│       ├── prompt-editor-template.php
+│       └── welcome-tab-template.php
+├── includes
 │   ├── class-ai-story-maker-log-management.php
 │   ├── class-ai-story-maker-story-generator.php
+│   ├── index.php
 │   └── shortcode-story-scroller.php
-├── public/
-│   ├── css/
-│   ├── images/
-│   └── templates/
-├── languages/
-❓ Frequently Asked Questions
-How do I configure API keys?
-Go to AI Story Maker > Settings, enter your OpenAI and Unsplash API keys, and save.
+├── languages
+│   ├── ai-story-maker-es_ES.mo
+│   ├── ai-story-maker-es_ES.po
+│   ├── ai-story-maker-fr_CA.mo
+│   ├── ai-story-maker-fr_CA.po
+│   └── ai-story-maker.pot
+└── public
+    ├── index.php
+    ├── css
+    │   ├── aistma-style.css
+    │   └── index.php
+    ├── images
+    │   └── logo.svg
+    └── templates
+        ├── aistma-post-template.php
+        └── index.php
+```
 
-Can I customize article formatting?
-Yes! Modify the General Instructions field in settings to define the structure, tone, and requirements for every story.
 
-How do I stop scheduled story generation?
-Set Generate New Stories Every (Days) to 0 to disable automatic generation.
+## 🧠 Sample Prompt Writing
 
-🔥 External Services Disclosure
-This plugin connects to external APIs:
+Example prompt:
+Write a news article about the future of renewable energy including at least two references.
 
-OpenAI API
-Used for generating text based on user prompts.
-[OpenAI Terms of Use](https://openai.com/policies/terms-of-use) | [Privacy Policy](https://openai.com/policies/privacy-policy)
+Example image placeholder inside prompt:
+{img_unsplash:solar,wind,renewable}
 
-Unsplash API
-Used for retrieving royalty-free images based on keywords.
-[Unsplash Terms](https://unsplash.com/terms) | [Privacy Policy](https://unsplash.com/privacy)
 
-Note: Use of these services may incur costs depending on your usage limits and account types.
+---
 
-📈 Roadmap (Upcoming Features)
-Integrate Pexels and additional image providers.
+## ❓ Frequently Asked Questions
 
-Add support for custom post types and bulk story generation.
+### How do I configure API keys?
 
-Introduce a Gutenberg Block for in-editor story creation.
+Go to **AI Story Maker > Settings** and enter your OpenAI and Unsplash API keys.
 
-🤝 Contributing
-Contributions are welcome!
+### Can I control the format of generated articles?
 
-Open an issue or submit a pull request on [GitHub Repository](https://github.com/hmamoun/ai-story-maker).
+Yes! Modify the **General Instructions** field to adjust the structure and tone.
 
-📜 License
-GPLv2 or later – free for personal and commercial use.
+### How do I disable scheduled generation?
 
-☕ Support the Project
-If you find this plugin useful, please consider [buying me a coffee](https://buymeacoffee.com/78vcTEm4i)! Your support helps continue development.
+Set **Generate New Stories Every (Days)** to `0`.
+
+---
+
+## 🔥 External Services Disclosure
+
+This plugin connects to:
+
+- **OpenAI API**  
+  Used for generating text based on prompts.  
+  - [OpenAI Terms of Service](https://openai.com/policies/terms-of-use)  
+  - [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy)
+
+- **Unsplash API**  
+  Used for fetching royalty-free images.  
+  - [Unsplash Terms of Service](https://unsplash.com/terms)  
+  - [Unsplash Privacy Policy](https://unsplash.com/privacy)
+
+_Note: Use of these services may incur costs depending on usage._
+
+---
+
+## 📈 Roadmap (Upcoming Features)
+
+- Add Pexels API support for images.
+- Support for custom post types.
+- Introduce a Gutenberg block for in-editor AI story generation.
+- Bulk content generation scheduler.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!  
+Submit issues or pull requests via [GitHub Repository](https://github.com/hmamoun/ai-story-maker).
+
+---
+
+## 📜 License
+
+Licensed under **GPLv2 or later** — free for personal and commercial use.
+
+---
+
+## ☕ Support the Project
+
+If you like this plugin, consider [buying me a coffee](https://buymeacoffee.com/78vcTEm4i)!
+
+

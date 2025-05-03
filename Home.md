@@ -161,6 +161,7 @@ ai-story-maker
 │   │   ├── admin.js
 │   │   └── index.php
 │   └── templates
+│       ├── general-settings-template.php
 │       ├── index.php
 │       ├── prompt-editor-template.php
 │       └── welcome-tab-template.php

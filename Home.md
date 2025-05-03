@@ -163,6 +163,7 @@ ai-story-maker
 │   └── templates
 │       ├── general-settings-template.php
 │       ├── index.php
+│       ├── log-table-template.php
 │       ├── prompt-editor-template.php
 │       └── welcome-tab-template.php
 ├── includes

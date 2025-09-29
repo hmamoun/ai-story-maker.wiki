@@ -1,3 +1,10 @@
+
+
+https://github.com/user-attachments/assets/43731e9b-bfe5-49f2-a08a-90109d628e32
+
+<img width="1746" height="899" alt="Screenshot 2025-09-28 at 8 08 19 PM" src="https://github.com/user-attachments/assets/4f5c4e55-1dd3-4548-8bc4-c22d75f8f29a" />
+<img width="1746" height="899" alt="Screenshot 2025-09-28 at 8 08 35 PM" src="https://github.com/user-attachments/assets/56296699-32bc-4a9b-b90e-7241cc44ae4d" />
+<img width="1746" height="899" alt="Screenshot 2025-09-28 at 8 10 15 PM" src="https://github.com/user-attachments/assets/e3fdbb1e-7cb9-4935-a54d-ea51ff9edaa1" />
 # AI Story Maker
 
 ## Overview
